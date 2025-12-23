@@ -1,0 +1,4 @@
+.employee-form-container { padding: 20px; }
+.employee-form label { display: block; margin-bottom: 10px; }
+.employee-form input { width: 100%; padding: 6px; }
+.employee-form button { margin-top: 10px; }
